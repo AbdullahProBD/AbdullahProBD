@@ -1,137 +1,45 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Abdullah+Al+Masud;AI+Engineering+Student;Backend+Developer;Automation+Enthusiast;Building+smart+systems+with+code" alt="Typing SVG" />
-
-<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" alt="snake animation" width="100%" />
-
-<p>
-  <img src="https://img.shields.io/badge/Focus-AI%20Systems-8B5CF6?style=for-the-badge&logo=brain&logoColor=white" alt="Focus" />
-  <img src="https://img.shields.io/badge/Backend-FastAPI%20%2B%20Python-10B981?style=for-the-badge&logo=python&logoColor=white" alt="Backend" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Collaboration" />
-</p>
-
-<h1>Abdullah Al Masud</h1>
-
-<p>
-  <a href="https://abdullahprobd.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Website-6366F1?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/AbdullahProBD" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:AbdullahProBD@proton.me" target="_blank">
-    <img src="https://img.shields.io/badge/Email-Proton%20Mail-D14836?style=flat-square&logo=protonmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-</div>
-
----
-
-## About Me
-
-I am a passionate AI engineering student and backend-focused developer with a strong interest in building reliable, scalable, and intelligent systems. I enjoy turning ideas into production-ready tools using Python, automation workflows, and modern cloud deployment patterns.
-
-- 🎓 Currently exploring advanced AI workflows and developer tooling
-- 💻 Specializing in Python, FastAPI, backend architecture, and automation
-- ⚙️ Building practical AI integrations and productivity-driven systems
-- ☁️ Comfortable with Docker, Azure, Vercel, and cloud deployment workflows
-- 🤝 Open to collaborative work on AI, automation, and software engineering projects
-
----
-
-## ⚡ Live Skills
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=700&color=8B5CF6&center=true&vCenter=true&width=700&lines=Python+%7C+FastAPI+%7C+AI+Automation;Backend+APIs+%7C+Cloud+Deployments;Automation+%7C+Problem+Solving+%7C+Clean+Code" alt="Live Skills" />
-
-</div>
-
----
-
-## 🧠 Core Strengths
-
-<div align="center">
-
-| Area | Focus |
-|------|-------|
-| AI & Automation | LLM integrations, workflow automation, intelligent tools |
-| Backend Development | FastAPI, API design, scalable backend logic |
-| Cloud & Deployment | Docker, Azure, Vercel, production-ready deployment |
-| Problem Solving | System thinking, optimization, and practical execution |
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-
-</div>
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://img.shields.io/github/stars/AbdullahProBD?style=for-the-badge&logo=github&label=Stars" alt="GitHub Stars" />
-<img src="https://img.shields.io/github/followers/AbdullahProBD?style=for-the-badge&logo=github&label=Followers" alt="GitHub Followers" />
-<img src="https://img.shields.io/badge/Top%20Languages-Python%20%2B%20FastAPI-8B5CF6?style=for-the-badge&logo=python&logoColor=white" alt="Top Languages" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Abdullah Al Masud, WordPress Developer & Web Designer">
+</picture>
 
 <p align="center">
-  <strong>Primary stack:</strong> Python • FastAPI • Docker • Azure • GitHub Actions
+<a href="https://abdullahmasud.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="38" alt="Website"></picture></a>
+<a href="https://www.linkedin.com/in/abdullahprobd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="38" alt="LinkedIn"></picture></a>
+<a href="https://www.behance.net/abdullahprobd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-behance-dark.svg"><img src="assets/link-behance-light.svg" height="38" alt="Behance"></picture></a>
+<a href="mailto:hello@abdullahmasud.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="38" alt="Email"></picture></a>
 </p>
 
----
+I'm a freelance WordPress developer and web designer from Bangladesh. I design and build websites for **solar companies** and **auto repair shops**, the kind of businesses people need to trust before they call.
 
-## 🚀 Current Focus
+I start with the business and the people it serves. Design, code and motion come after that.
 
-- Building AI-powered tools with real-world utility
-- Designing clean and scalable backend APIs
-- Exploring LLM integrations and automation workflows
-- Improving developer experience through practical software solutions
-
----
-
-## 🤝 Connect
-
-<div align="center">
-
-<a href="https://github.com/AbdullahProBD" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://abdullahprobd.github.io/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:AbdullahProBD@proton.me" target="_blank">
-  <img src="https://img.shields.io/badge/Email-Proton%20Mail-D14836?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AbdullahProBD&label=Profile+Views&color=7C3AED&style=flat-square" alt="Profile Views" />
-</div>
+### What I do
 
 <p align="center">
-  <sub>⚡ Crafted with passion by Abdullah Al Masud • © 2026</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/do-design-dark.svg">
+  <img src="assets/do-design-light.svg" width="400" alt="Web design: sites and redesigns planned around the people who will use them">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/do-code-dark.svg">
+  <img src="assets/do-code-light.svg" width="400" alt="WordPress development: custom themes and plugins, plus Elementor builds">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/do-motion-dark.svg">
+  <img src="assets/do-motion-light.svg" width="400" alt="Motion and interaction: GSAP animation that guides the eye and keeps pages fast">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/do-auto-dark.svg">
+  <img src="assets/do-auto-light.svg" width="400" alt="Business automation: lead alerts, forms to Google Sheets and AI support chatbots">
+</picture>
 </p>
+
+### What I work with
+
+<table>
+<tr><td><b>WordPress</b></td><td><code>Elementor</code> <code>Custom themes</code> <code>Custom plugins</code></td></tr>
+<tr><td><b>Front end</b></td><td><code>Next.js</code> <code>React</code> <code>Tailwind CSS</code> <code>Bootstrap</code></td></tr>
+<tr><td><b>Motion</b></td><td><code>GSAP</code> <code>ScrollTrigger</code> <code>Lenis</code></td></tr>
+<tr><td><b>Automation</b></td><td><code>Google Sheets</code> <code>Telegram</code> <code>WhatsApp</code> <code>AI chatbots</code></td></tr>
+</table>
